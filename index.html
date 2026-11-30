@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot | Live Demo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1410;
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #153d28;
+            color: #6ee7a0;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        p {
+            color: #b4c5bb;
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 550px;
+        }
+
+        .card {
+            background: #14221a;
+            border: 1px solid #284b35;
+            border-radius: 16px;
+            padding: 24px;
+            max-width: 550px;
+            margin-top: 32px;
+        }
+
+        h2 {
+            color: #6ee7a0;
+            margin-top: 0;
+        }
+
+        df-messenger {
+            --df-messenger-button-titlebar-color: #16834b;
+            --df-messenger-button-titlebar-font-color: #ffffff;
+            --df-messenger-chat-background-color: #f0f7f2;
+            --df-messenger-bot-message: #dcebe1;
+            --df-messenger-user-message: #a7e4bc;
+            --df-messenger-font-color: #15251b;
+            --df-messenger-send-icon: #16834b;
+        }
+
+        @media (max-width: 700px) {
+            main {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <span class="badge">Interactive Live Demo</span>
+
+        <h1>AI Conversational Agent</h1>
+
+        <p>
+            Welcome to my chatbot demonstration. This project
+            showcases natural language processing, intent
+            recognition, entity extraction, and dynamic
+            responses using Google Dialogflow.
+        </p>
+
+        <div class="card">
+            <h2>Try It Yourself</h2>
+
+            <p>
+                Use the chat window to interact with the agent.
+                Ask questions naturally and explore its
+                conversational capabilities.
+            </p>
+        </div>
+
+        <p style="font-size: 14px; margin-top: 32px;">
+            Developed by Tyler Randall<br>
+            Artificial Intelligence Project
+        </p>
+    </main>
+
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+    <df-messenger
+        intent="WELCOME"
+        chat-title="AI Conversational Agent"
+        agent-id="cbb692c5-7d72-47c5-b866-a39930bb9caf"
+        language-code="en"
+        expand="true"
+    ></df-messenger>
+
+</body>
+</html>
